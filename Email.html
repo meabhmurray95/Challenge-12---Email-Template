@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Bloom Coffee Roasters</title>
+    <meta charset="UFT-8" />
+    <meta name="viewport" content="width-device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  </head>
+
+  <style> 
+
+    body {
+      background-color: rgb(156, 183, 168);
+    }
+
+    h1 {
+      font-size: 60px;
+      margin-left: 10px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      color: rgb(132, 95, 95);
+      text-align: center;
+    }
+
+    p {
+      font-size: 20px;
+      margin-left: 10px;
+      margin-top: 10px;
+      text-align:center;
+    }
+
+/* This is the product styling */
+
+    h2 {
+      font-size: 40px;
+      margin-left: 10px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      text-align: center;
+    }
+
+    #product p {
+      font-size: 15px;
+      margin-left: 10px;
+    }
+
+    #main-product-container {
+      margin-top: 50px;
+    }
+
+    #product {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      width: 75vw;
+      margin-left: 150px;
+    }
+
+    figure {
+      margin: 10px;
+      padding: 0px;
+      position: relative;
+    }
+
+    figure img {
+      width: 25%;
+    }
+
+    #product img {
+      padding: 0px;
+      position: relative;
+      width: 100%;
+      box-sizing: border-box;
+      box-shadow: 0px 0px 3px;
+      z-index: -1;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    #product button {
+      background-color: rgb(132, 95, 95);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 2rem;
+      display: block;
+      margin: auto;
+      margin-top: 10px;
+    }
+
+    #product button:hover {
+      color: rgb(134, 131, 131);
+      text-decoration: underline;
+    }
+
+    /* This is the maker styling */
+
+    h2 {
+      font-size: 40px;
+      margin-left: 10px;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      text-align: center;
+    }
+
+    #maker p {
+      font-size: 15px;
+      margin-left: 10px;
+    }
+
+    #main-maker-container {
+      margin-top: 50px;
+    }
+
+    #maker {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      width: 75vw;
+      margin-left: 150px;
+    }
+
+    figure {
+      margin: 10px;
+      padding: 0px;
+      position: relative;
+    }
+
+    figure img {
+      width: 25%;
+    }
+
+    #maker img {
+      padding: 0px;
+      position: relative;
+      width: 100%;
+      box-sizing: border-box;
+      box-shadow: 0px 0px 3px;
+      z-index: -1;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    #maker button {
+      background-color: rgb(132, 95, 95);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 2rem;
+      display: block;
+      margin: auto;
+      margin-top: 10px;
+    }
+
+    #maker button:hover {
+      color: rgb(134, 131, 131);
+      text-decoration: underline;
+    }
+
+  /* This is the icon styling */
+
+    .socials {
+      text-align: center;
+      margin: auto;
+    }
+
+    i {
+      padding: 15px;
+      font-size: 30px;
+      width: 50px;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 50%;
+    }
+
+    i.fa-instagram {
+      background: #E4405F;
+      color: white;
+    }
+
+    i.fa-facebook {
+      background: #0866ff;
+      color: white;
+    }
+
+    i.fa-twitter {
+      background: rgb(85, 164, 244);
+      color: white;
+    }
+
+    i.fa:hover {
+      opacity: 0.8;
+    }
+
+  /* This is the banner styling */
+
+    .bottom-banner {
+      background-color: rgb(132, 95, 95);
+      color: rgb(156, 183, 168);
+      font-size: 40px;
+      text-align: center;
+      padding: 5px;
+      border-radius: 5%;
+      width: 60%;
+      margin: auto;
+      margin-top: 10%;
+    }
+
+    .bottom-banner h3 {
+      margin:auto;
+      padding: 5px;
+    }
+
+    .bottom-banner p {
+      margin:auto;
+    }
+
+    .bottom-banner button {
+      background-color: rgb(156, 183, 168);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+      display: block;
+      margin: auto;
+      margin-top: 10px;
+    }
+
+    .bottom-banner button:hover {
+      color: rgb(134, 131, 131);
+      text-decoration: underline;
+    }
+
+  /* This is the subscribe styling */
+
+    .container {
+      display: flex;
+      flex-wrap: wrap; /* Makes it responsive */
+      gap: 20px;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgb(132, 95, 95);
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .contact-information, .form-fillout {
+      flex: 1 1 300px; 
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .contact-information p, .form-fillout p {
+      color: white;
+      margin-left: 10px;
+      margin-bottom: 2px;
+    }
+
+    .form-fillout {
+      color: white;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-size: 20px;
+      margin-left: 20px;
+      text-align: center;
+    }
+
+    .form-fillout input {
+      width: 40%;
+      padding: 0.55rem;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      font-size: 1rem;
+      margin-top: 5px;
+    }
+
+    .form-fillout button {
+      background-color: rgb(156, 183, 168);
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 1rem;
+      display: block;
+      margin: auto;
+      margin-top: 10px;
+    }
+
+    .form-fillout button:hover {
+      color: rgb(134, 131, 131);
+      text-decoration: underline;
+    }
+  </style>
+
+  <body>
+  <!-- This is the Header section -->
+  
+    <h1><b>Bloom Coffee Roasters</b></h1>
+      <p>
+        With each brew we take pride in mastering the art of balancing the flavors
+        and aromas to create a truly unique and satisfying experience. Our coffee
+        is a labour of love that starts with carefully selecting beans from
+        different regions around the world. We then roast and grind the beans to
+        perfection, ensuring a rich and flavorful cup everytime.
+      </p>
+
+  <!-- This is the Coffee Product section-->
+
+    <div id="main-product-container">
+     
+      <h2>Our awesome products</h2>
+
+    <div id="product">
+      <figure>
+        <img src="images/columbiacoffee.jpg"
+          alt="Columbian Coffee"
+          height="200"/>
+        <figcaption>
+          <button>Colombian</button>
+        </figcaption>
+        <p>A smooth balanced coffee that hits just the right notes</p>
+      </figure>
+
+      <figure>
+        <img src="images/ethiopiacoffee.jpg"
+          alt="Ethiopian Coffee"
+          height="200"/>
+          <figcaption>
+            <button>Ethiopian</button>
+          </figcaption>
+          <p>Roasted in small batches for optimum flavour</p>
+      </figure>
+
+      <figure>
+        <img src="images/brazilcoffee.jpg"
+          alt="Brazilian Coffee"
+          height="200"/>
+          <figcaption>
+            <button>Brazilian</button>
+          </figcaption>
+          <p>We use a chemical free process which retains all the flavours of this outstanding Brazilian 
+            coffee</p>
+      </figure>
+    </div>
+
+  <!-- This is the Coffee Makers section -->
+
+   <div id="main-maker-container">
+     
+      <h2>Check out our Coffee Makers</h2>
+
+    <div id="maker">
+     <figure>
+        <img src="images/aeropress.jpg"
+          alt="Aeropress"
+          height="200"/>
+          <figcaption>
+            <button onclick="location.href='clotheswebsite.html'">Aeropress</button>
+          </figcaption>
+          <p>3-in-1 brew technology that combines easy to brew methods with portability</p>
+      </figure> 
+      
+      <figure>
+        <img src="images/espressomachine.jpg"
+          alt="Espresso Machine"
+          height="200"/>
+        <figcaption>
+          <button onclick="location.href='portfoliohome.html'">Espresso Machine</button>
+        </figcaption>
+        <p>Create your own speciality coffee at home, from bean to espresso in less than a minute</p>
+      </figure>
+
+      <figure>
+        <img src="images/chemex.jpg"
+          alt="Chemex"
+          height="200"/>
+          <figcaption>
+            <button onclick="location.href='cafewebsite.html'">Chemex</button>
+          </figcaption>
+          <p>The Chemex delivers the purest flavour experience while it is still simple and easy to use</p>
+      </figure>
+    </div>
+
+  <!-- This is the Footer section -->
+
+    <div class="bottom-banner">
+      <h3>Bloom Coffee Roasters Gift Card</h3>
+      <p><i>The perfect gift</i></p>
+      <button>Shop Now</button>
+    </div>
+
+      <h2>Bloom Coffee Roasters</h2> 
+    <div class="container">
+      <div class="form-fillout">
+        <p><b>Subscribe to Newsletter</b></p>
+          <form action="form-handler.php2" method="post"></form><br/>
+          <label for="email">Email Address:</label><br/>
+          <input 
+          type="email" 
+          id="email"
+          name="email"><br/>
+          <button>Subscribe</button>
+      </div>
+      <div class="contact-information">
+          <p><b>Contact Information</b><br/><br/> <b>Address:</b> <br/>3 Applewood Street, <br/>Edinburgh, <br/>EH77 897<br/> 
+              <b>Email:</b> meabh@bloomcoffeeroasters.co.uk <br/> 
+              <b>Phone:</b> 0899997584</p>
+      </div>
+    </div>
+    
+    <div class="socials">
+      <a href="https://www.instagram.com"></a>
+      <i class="fa fa-instagram"></i>
+      <i class="fa fa-facebook"></i>
+      <i class="fa fa-twitter"></i>
+      <p> &copy; 2024 Bloom Coffee Roasters</p>
+    </div>
+  </body>
+</html>
